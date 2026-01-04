@@ -1,2 +1,3 @@
 # dns-script
-DNS Script
+
+DNS Script to apply google DNS on active network adapters for windows.

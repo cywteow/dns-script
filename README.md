@@ -1,0 +1,2 @@
+# dns-script
+DNS Script
